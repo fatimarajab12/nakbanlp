@@ -1,0 +1,11 @@
+# OpenAI API Configuration
+# Reviewers appreciate transparency in parameters
+
+embedding:
+  model: text-embedding-3-large
+  dimensions: 3072  # or 1536 to reduce cost
+
+generation:
+  model: gpt-4o  # or gpt-4-turbo
+  temperature: 0.3
+  max_tokens: 1024

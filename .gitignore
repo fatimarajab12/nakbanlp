@@ -1,0 +1,20 @@
+# API keys
+.env
+*.env
+config/*secret*
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Data / large files
+*.faiss
+indexing/embeddings.npy
+indexing/metadata.json
+indexing/chunk_ids.json
+
+# IDE
+.idea/
+.vscode/
