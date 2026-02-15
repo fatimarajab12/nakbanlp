@@ -11,6 +11,7 @@ venv/
 
 # Data / large files
 *.faiss
+evaluation/temp_answers/
 indexing/embeddings.npy
 indexing/metadata.json
 indexing/chunk_ids.json

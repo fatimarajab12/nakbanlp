@@ -1,18 +1,23 @@
 import chromadb
 import json
 import os
-import yaml
 import re
+import sys
 from pathlib import Path
 from sentence_transformers import SentenceTransformer
 from dotenv import load_dotenv
 
 ROOT = Path(__file__).resolve().parent.parent
 load_dotenv(ROOT / ".env")
-CONFIG_PATH = ROOT / "config" / "openai.yaml"
+if str(ROOT) not in sys.path:
+    sys.path.insert(0, str(ROOT))
+
+from core.config import load_config
+
 CHROMA_DB_DIR = ROOT / "data" / "chroma_db"
 BACKUP_FILE = ROOT / "data" / "chunks" / "chroma_backup.json"
 MODEL_NAME = "intfloat/multilingual-e5-large"
+
 
 def normalize_arabic(text: str) -> str:
     """Normalize Arabic text for better matching"""
@@ -27,19 +32,15 @@ def normalize_arabic(text: str) -> str:
     
     return text
 
-def load_config():
-    with open(CONFIG_PATH) as f:
-        return yaml.safe_load(f)
-
 class MultilingualE5EmbeddingFunction:
-    """Custom embedding function using local multilingual-e5-large"""
-    def __init__(self, model_name=MODEL_NAME):
+    """E5 embedding function. Use prefix='query' for retrieval, prefix='passage' for indexing."""
+    def __init__(self, model_name=MODEL_NAME, prefix: str = "query"):
+        self.prefix = prefix
         print(f"[*] Loading local embedding model: {model_name}")
         self.model = SentenceTransformer(model_name)
-        
+
     def __call__(self, input: list[str]) -> list[list[float]]:
-        # E5: use "query: " prefix for retrieval
-        texts = [f"query: {t}" for t in input]
+        texts = [f"{self.prefix}: {t}" for t in input]
         embeddings = self.model.encode(texts, convert_to_numpy=True)
         return embeddings.tolist()
 

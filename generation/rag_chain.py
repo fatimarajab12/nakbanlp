@@ -11,7 +11,6 @@ from dotenv import load_dotenv
 load_dotenv(ROOT / ".env")
 
 import json
-import yaml
 
 try:
     from langchain_openai import ChatOpenAI
@@ -22,15 +21,10 @@ except ModuleNotFoundError:
     _USE_LANGCHAIN = False
 
 from core.langchain_helpers import NakbaLangChainRetriever
+from core.config import load_config
 
-CONFIG_PATH = ROOT / "config" / "openai.yaml"
 PROMPT_PATH = ROOT / "prompts" / "prompt_template.txt"
 OUTPUT_DIR = ROOT / "evaluation" / "answers_rag"
-
-
-def load_config():
-    with open(CONFIG_PATH, encoding="utf-8") as f:
-        return yaml.safe_load(f)
 
 
 def load_prompt_template():
@@ -76,25 +70,41 @@ def build_rag_chain(top_k: int = 5):
 
 
 def run(question: str, top_k: int = 5) -> dict:
+    import time
     chain, retriever, backend = build_rag_chain(top_k=top_k)
     docs = retriever.invoke(question)
     passages = format_passages_from_docs(docs)
     template = load_prompt_template()
     prompt_text = template.format(question=question, passages=passages)
-    if backend == "langchain":
-        answer = chain.invoke({"question": question, "passages": passages})
-    else:
-        from openai import OpenAI
-        config = load_config()
-        gen = config.get("generation", {})
-        client = OpenAI()
-        resp = client.chat.completions.create(
-            model=gen.get("model", "gpt-4o"),
-            messages=[{"role": "user", "content": prompt_text}],
-            temperature=gen.get("temperature", 0.3),
-            max_tokens=gen.get("max_tokens", 1024),
-        )
-        answer = resp.choices[0].message.content
+    max_retries = 3
+    for attempt in range(max_retries):
+        try:
+            if backend == "langchain":
+                answer = chain.invoke({"question": question, "passages": passages})
+            else:
+                from openai import OpenAI
+                config = load_config()
+                gen = config.get("generation", {})
+                client = OpenAI()
+                resp = client.chat.completions.create(
+                    model=gen.get("model", "gpt-4o"),
+                    messages=[{"role": "user", "content": prompt_text}],
+                    temperature=gen.get("temperature", 0.3),
+                    max_tokens=gen.get("max_tokens", 1024),
+                )
+                answer = resp.choices[0].message.content
+            break
+        except Exception as e:
+            is_rate_limit = (
+                getattr(e, "code", None) == "rate_limit_exceeded"
+                or "rate_limit" in str(type(e).__name__).lower()
+                or "429" in str(getattr(e, "response", e))
+            )
+            if is_rate_limit and attempt < max_retries - 1:
+                wait = 10 * (attempt + 1)
+                time.sleep(wait)
+                continue
+            raise
     return {
         "question": question,
         "answer": answer,

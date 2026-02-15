@@ -5,55 +5,30 @@ Pipeline to process PDFs and ingest into Chroma with improved metadata
 import os
 import json
 import chromadb
-import yaml
+import sys
 from pathlib import Path
 from dotenv import load_dotenv
-from sentence_transformers import SentenceTransformer
+
+ROOT = Path(__file__).resolve().parent.parent
+load_dotenv(ROOT / ".env")
+if str(ROOT) not in sys.path:
+    sys.path.insert(0, str(ROOT))
 
 from pdf_extractor import PDFTextExtractor
 from text_chunker import TextChunker
 from tabular_metadata import get_tabular_store
+from retrieval.retriever import MultilingualE5EmbeddingFunction
+from core.config import load_config
 
 # Configuration
-ROOT = Path(__file__).resolve().parent.parent
-load_dotenv(ROOT / ".env")
-
-CONFIG_PATH = ROOT / "config" / "openai.yaml"
 PDF_DIRS = {
     "en": ROOT / "data" / "PDF" / "EN" / "NakbaENStories",
     "ar": ROOT / "data" / "PDF" / "AR" / "NakbaARStories",
 }
 
 CHROMA_DB_DIR = ROOT / "data" / "chroma_db"
-COLLECTION_NAME = "nakba_stories_v3" 
+COLLECTION_NAME = "nakba_stories_v3"
 OUTPUT_CHUNKS_FILE = ROOT / "data" / "chunks" / "processed_chunks.jsonl"
-MODEL_NAME = "intfloat/multilingual-e5-large"
-
-def load_config():
-    with open(CONFIG_PATH) as f:
-        return yaml.safe_load(f)
-
-class MultilingualE5EmbeddingFunction:
-    """Custom embedding function using local multilingual-e5-large"""
-    def __init__(self, model_name=MODEL_NAME):
-        print(f"[*] Loading local embedding model: {model_name}")
-        self.model = SentenceTransformer(model_name)
-        
-    def __call__(self, input: list[str]) -> list[list[float]]:
-        # E5: "passage: " for indexing, "query: " for search
-        texts = [f"passage: {t}" for t in input]
-        embeddings = self.model.encode(texts, convert_to_numpy=True)
-        return embeddings.tolist()
-
-    def embed_query(self, *args, **kwargs):
-        """Single-query embedding. Chroma expects a list of one vector (Sequence[Sequence[float]])."""
-        text = kwargs.get("input") or (args[0] if args else "")
-        if isinstance(text, list):
-            text = text[0] if text else ""
-        return self([text or " "])
-
-    def name(self):
-        return "MultilingualE5"
 
 def process_pdfs_and_ingest():
     """
@@ -150,8 +125,8 @@ def process_pdfs_and_ingest():
         print("  Using ephemeral ChromaDB client as fallback")
         client = chromadb.EphemeralClient()
     
-    # Using local multilingual-e5-large embeddings
-    embedding_function = MultilingualE5EmbeddingFunction()
+    # Using local multilingual-e5-large (passage prefix for indexing)
+    embedding_function = MultilingualE5EmbeddingFunction(prefix="passage")
     
     # Reset collection if exists to ensure clean start
     try:

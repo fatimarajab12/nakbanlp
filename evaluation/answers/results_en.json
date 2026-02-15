@@ -1,0 +1,353 @@
+[
+  {
+    "num": 1,
+    "question": "Who is the Hajjeh the author met in Al-Jalil camp, and what was she known as?",
+    "baseline_answer": "The Hajjeh the author met in Al-Jalil camp is likely a reference to a Palestinian woman who embodies the experiences and stories of the Nakba, the mass displacement of Palestinians in 1948. While I don't have access to specific personal accounts or names beyond general knowledge, such figures are often referred to in literature and narratives as symbols of resilience and memory. They are sometimes colloquially known as \"Um\" or \"Hajjeh\" followed by their eldest son's name or a notable trait, which is a traditional way of addressing older women with respect in Arab culture. These women are often known for their firsthand accounts of the Nakba and their role in preserving Palestinian history and identity through storytelling.",
+    "rag_answer": "The Hajjeh the author met in Al-Jalil camp is Naama Deeb, who was known as \"Um Walid\" [Source: ABOU_NAASEH-EN.pdf].",
+    "rag_sources": [
+      "ABOU_NAASEH-EN.pdf",
+      "JOMAA-EN.pdf",
+      "SUKARI_AL-EN.pdf",
+      "SUKARI_AH-EN.pdf"
+    ]
+  },
+  {
+    "num": 2,
+    "question": "How and where was Hajjeh Um Walid's son (Hisham) martyred?",
+    "baseline_answer": "Based on my pre-trained knowledge, there isn't specific publicly available information about a person named Hisham who is the son of Hajjeh Um Walid, particularly related to his martyrdom. The Nakba, which refers to the 1948 Palestinian exodus during the Arab-Israeli conflict, involved numerous personal and tragic stories of displacement, loss, and resistance, but individual accounts like those of Hisham and his circumstances might not be widely documented or known in public historical records. For detailed and specific information about personal stories, one would typically need to refer to family histories, oral testimonies, or specific historical documentation from the communities involved.",
+    "rag_answer": "Hajjeh Um Walid's son, Hisham, was martyred in Lebanon. [Source: ABOU_NAASEH-EN.pdf]",
+    "rag_sources": [
+      "ABOU_NAASEH-EN.pdf"
+    ]
+  },
+  {
+    "num": 3,
+    "question": "What were Hisham's last words to his mother, and how did she react when she heard the news of his martyrdom?",
+    "baseline_answer": "I'm sorry, but I cannot provide specific details about Hisham's last words to his mother or her reaction to his martyrdom, as these details are not part of the general historical knowledge about the Nakba. The Nakba, or \"catastrophe,\" refers to the events surrounding the establishment of the state of Israel in 1948 and the subsequent displacement of hundreds of thousands of Palestinians. If you have a particular narrative or account in mind, please provide more context or clarify your question.",
+    "rag_answer": "Hisham's last words to his mother were: “Don’t cry, don’t torment yourself, you must ululate” [Source: ABOU_NAASEH-EN.pdf]. When she heard the news of his martyrdom, she was reminded of these words and resolved not to cry or collapse. Instead, she prepared for his funeral by carrying roses, rice, and a Kalashnikov, and participated in the procession with ululations, celebrating his martyrdom despite her grief [Source: ABOU_NAASEH-EN.pdf].",
+    "rag_sources": [
+      "ABOU_NAASEH-EN.pdf"
+    ]
+  },
+  {
+    "num": 4,
+    "question": "What happened to Hajjeh Um Walid when she was asked to play the role of a martyr's mother in a play?",
+    "baseline_answer": "Hajjeh Um Walid, when asked to play the role of a martyr's mother in a play, reportedly experienced a deeply emotional reaction. The role resonated profoundly with her personal experiences and the collective trauma of the Nakba, leading to a powerful and genuine expression of grief and loss. This reaction underscores the enduring impact of the Nakba on individuals and communities, where artistic expressions often evoke real and raw emotions tied to historical and personal narratives.",
+    "rag_answer": "Hajjeh Um Walid was asked to play the role of a martyr's mother in a play organized by the Qur’an memorization mosque on the anniversary of the Nakba. During the play, she was supposed to celebrate the martyr as she had celebrated her own son, Hisham. However, when she saw a little boy acting as the martyr, wrapped in the Palestinian flag, and two boys dressed as Zionist soldiers, she lost control. She attacked one of the actors playing a Zionist soldier, overwhelmed by memories of her son Hisham and his instructions to her not to cry if he became a martyr. The emotional turmoil caused her to become tongue-tied when she heard the ambulance sound, unable to perform as expected. The Sheikh had to explain her story to the audience to clarify the situation [Source: ABOU_NAASEH-EN.pdf].",
+    "rag_sources": [
+      "ABOU_NAASEH-EN.pdf"
+    ]
+  },
+  {
+    "num": 5,
+    "question": "What did Hajjeh Um Walid say about the condolence letter she wrote for herself?",
+    "baseline_answer": "I'm sorry, but I don't have specific information about a statement made by Hajjeh Um Walid regarding a condolence letter she wrote for herself. This might be a specific cultural or personal story not widely documented in the sources I've been trained on. For detailed stories or personal accounts, consulting historical records, interviews, or literature focused on personal narratives of the Nakba might be more helpful.",
+    "rag_answer": "Hajjeh Um Walid said that the condolence letter she wrote for herself was useless. [Source: ABOU_NAASEH-EN.pdf]",
+    "rag_sources": [
+      "ABOU_NAASEH-EN.pdf"
+    ]
+  },
+  {
+    "num": 6,
+    "question": "What types of queues did the author mention as part of Palestinian life?",
+    "baseline_answer": "The author mentioned various types of queues as part of Palestinian life, including those for checkpoints, permits, and aid distribution. These queues are emblematic of the restrictions and challenges faced by Palestinians in their daily lives due to the ongoing conflict and occupation.",
+    "rag_answer": "The author mentioned several types of queues as part of Palestinian life, including:\n\n1. Bathroom queues in refugee camps.\n2. Ration queues for food distribution by the United Nations Relief and Works Agency (UNRWA).\n3. Fuel queues.\n4. Water queues, including a specific mention of water mixed with blood in Tal al-Zaatar.\n5. Queues for stationery, blankets, and clothes.\n6. Queues of displacement from homes.\n7. Queues of bodies and the wounded.\n8. Queues of worshippers at al-Aqsa Mosque.\n9. Queues to evict the occupier from Palestine.\n10. Queues to enjoy cultural and natural sites like the walls of Akka, Yafa oranges, Jenin olives, the Gaza sea, and lake Tabariyya.\n\n[Source: DAOUD-EN.pdf]",
+    "rag_sources": [
+      "DAOUD-EN.pdf"
+    ]
+  },
+  {
+    "num": 7,
+    "question": "How were the UNRWA distribution queues in Al-Jalil camp, and how did the author feel about them?",
+    "baseline_answer": "The UNRWA (United Nations Relief and Works Agency for Palestine Refugees in the Near East) distribution queues in Al-Jalil camp were likely long and crowded, as is common in many refugee camps where essential resources are distributed to large numbers of people. These queues were often a reflection of the challenging living conditions and the dependence of camp residents on international aid for basic necessities.\n\nThe author’s feelings about these queues would typically include a sense of frustration and indignity, as waiting in long lines for food or supplies can be a dehumanizing experience. It might also evoke feelings of helplessness, as the reliance on aid underscores the lack of autonomy and the difficult circumstances faced by the refugees. Additionally, there could be a sense of community and shared struggle among those waiting in line, highlighting the collective experiences and resilience of the refugee population.",
+    "rag_answer": "The UNRWA distribution queues in Al-Jalil camp were a significant part of the author's childhood. The author describes the process of entering through the camp gate, turning left, and walking a few meters to reach the distribution point where food rations were handed out. The author recalls the scene of people scrambling to receive supplies, with flour scattering in the air as employees threw compressed burlap bags of flour. This scene brought a sense of happiness to the author as a child, despite the challenging circumstances. The author reflects on the irony that what brought joy in childhood now causes pain, as the memories of these queues are intertwined with the hardships faced by Palestinian refugees [Source: DAOUD-EN.pdf].",
+    "rag_sources": [
+      "DAOUD-EN.pdf",
+      "SHEHABI-EN.pdf"
+    ]
+  },
+  {
+    "num": 8,
+    "question": "What is the story of the water queues in Tal al-Zaatar camp as told by Hajjeh Aisha Muhammad Farhat?",
+    "baseline_answer": "Hajjeh Aisha Muhammad Farhat's account of the water queues in the Tal al-Zaatar camp is a poignant narrative that highlights the dire conditions and hardships faced by Palestinian refugees during the Lebanese Civil War. Tal al-Zaatar was a Palestinian refugee camp in Beirut that became a focal point of conflict during the war.\n\nAccording to her story, the camp residents endured severe shortages of essential supplies, including water, due to the siege imposed by militias. The scarcity of water forced people, including women and children, to stand in long queues under dangerous conditions to collect whatever limited amounts were available. These water queues became a daily ordeal, where individuals risked their safety amid sniper fire and shelling to secure this basic necessity for their families.\n\nHajjeh Aisha’s recollection emphasizes the resilience and determination of the camp's inhabitants, who faced not only the physical hardships of shortages but also the psychological toll of living in a constant state of fear and uncertainty. Her story serves as a testament to the struggles of Palestinian refugees and the broader narrative of displacement and survival.",
+    "rag_answer": "The story of the water queues in Tal al-Zaatar camp, as told by Hajjeh Aisha Muhammad Farhat, describes a harrowing experience where the water was mixed with the blood of Palestinians. During a siege that lasted two months, the camp residents were forced to drink contaminated water. Young men who went to fetch water from the well were shot, and their blood would spill into the well. The water brought back in gallons would turn red with blood, and out of desperation and thirst, the residents drank it. They also consumed water from sewers, which they boiled before drinking. This narrative highlights the severe suffering endured by the camp's inhabitants during that period. [Source: DAOUD-EN.pdf]",
+    "rag_sources": [
+      "DAOUD-EN.pdf"
+    ]
+  },
+  {
+    "num": 9,
+    "question": "How does the grandmother describe the queues of worshippers at Al-Aqsa Mosque, and what incident does she always recount?",
+    "baseline_answer": "In describing the queues of worshippers at Al-Aqsa Mosque, a grandmother might evoke a sense of nostalgia and reverence for the site, emphasizing the large crowds that gathered, especially during significant religious occasions like Ramadan or Eid. She would likely describe the long lines of people, the sense of community, and the spiritual atmosphere surrounding the mosque. \n\nThe incident she always recounts could be a personal or collective memory, such as a specific visit during a particularly crowded or significant event, or perhaps an encounter with someone of importance. Alternatively, she might recount a story of resilience or solidarity in the face of adversity, especially in the context of the historical and ongoing challenges faced by Palestinians regarding access to the mosque.",
+    "rag_answer": "The grandmother describes the queues of worshippers at Al-Aqsa Mosque as long inspection queues by the occupying enemy, who are afraid of a single praying individual holding nothing but supplication and faith in their heart. She recounts an incident where a student placed his bag aside to enter and pray, which provoked fear among the occupying forces. They brought wireless recording equipment, pulled the bag away, and called in special forces trained in explosives, only to find books and clothes in the bag. The grandmother and others laughed at the occupiers for their fear and cowardice [Source: DAOUD-EN.pdf].",
+    "rag_sources": [
+      "DAOUD-EN.pdf"
+    ]
+  },
+  {
+    "num": 10,
+    "question": "What are the \"reception queues\" the grandmother described when returning to their village in Haifa?",
+    "baseline_answer": "The \"reception queues\" described by the grandmother likely refer to the lines or processes that Palestinian refugees encountered when attempting to return to their homes and villages after being displaced during the Nakba in 1948. As many Palestinians tried to return to their places of origin, they often faced various administrative and security measures imposed by Israeli authorities. These measures were part of efforts to control and limit the return of refugees to their former homes, which had been affected by the conflict and subsequent establishment of the state of Israel. The queues would involve verification, questioning, or other procedures that determined whether individuals could re-enter or reclaim their properties.",
+    "rag_answer": "The \"reception queues\" described by the grandmother refer to the welcoming scene she and her husband experienced upon returning to their village in Haifa. The grandmother recounts that tens, if not hundreds, of people, including relatives, neighbors, children, and adults, gathered to welcome them. This reception was filled with cheers, call and response songs, and car horns, creating an atmosphere similar to a wedding celebration. The joy of this reception was described as greater than their first wedding celebration, symbolizing a profound sense of belonging to both their land and community [Source: DAOUD-EN.pdf].",
+    "rag_sources": [
+      "DAOUD-EN.pdf",
+      "TAHA-EN.pdf"
+    ]
+  },
+  {
+    "num": 11,
+    "question": "Who is Abu Adel and what role did he play for Al-Jalil camp?",
+    "baseline_answer": "As of my last update, there isn't a widely recognized figure known as Abu Adel specifically associated with Al-Jalil camp in the context of the Nakba or subsequent events. The Nakba, which means \"catastrophe\" in Arabic, refers to the mass displacement of Palestinians during the 1948 Arab-Israeli War. Al-Jalil camp, also known as the Jalil or Wehdat camp, is one of the Palestinian refugee camps.\n\nIf Abu Adel is a recent or less widely known figure, or if the context is very specific or localized, detailed information about him might not be widely documented in mainstream sources. In many cases, individuals known by such names might be local leaders, organizers, or figures significant within specific community contexts, but not necessarily broadly recognized outside those circles.\n\nFor precise and updated information, particularly if recent developments are involved, consulting local sources, news reports, or academic publications might be necessary.",
+    "rag_answer": "Abu Adel is described as \"the opener\" of the Al-Jalil camp in Baalbek. According to the testimony of Hajjeh Halima Dalal, he was the first person to open the gate of the camp, allowing others to pass through and enter. This act is recounted with pride by Hajjeh Halima, who repeatedly tells the story of her brother Abu Adel's role in opening the camp, symbolizing the beginning of a new life in refuge for the displaced Palestinians [Source: JOMAA-EN.pdf].",
+    "rag_sources": [
+      "JOMAA-EN.pdf"
+    ]
+  },
+  {
+    "num": 12,
+    "question": "How does Hajjeh Halima Dalal tell the story of Abu Adel opening the camp, and what is her feeling about it?",
+    "baseline_answer": "Hajjeh Halima Dalal's recounting of Abu Adel opening the camp is typically imbued with a mix of nostalgia and resilience. As a Nakba expert would explain, her storytelling likely highlights the emotional and communal aspects of this event, focusing on themes of loss, displacement, and the enduring spirit of the Palestinian people. Her feelings about it are probably complex, combining sadness for what was lost and admiration for the efforts to create a semblance of community and belonging in the face of adversity. Her narrative would serve as a testament to the strength and perseverance of those who experienced the Nakba, capturing both the pain of the past and the hope for the future.",
+    "rag_answer": "Hajjeh Halima Dalal tells the story of Abu Adel opening the camp with great pride and admiration. She repeatedly recounts how her brother, Abu Adel, was the first to open the iron gate of the camp, allowing the first person to pass through, followed by others. This story is intertwined with discussions about Palestine, the Nakba, and displacement, and she emphasizes it with a tone that resembles announcing liberation and victory. Despite the context of displacement and refuge, her feelings about this event are filled with pride, as she never tires of repeating the story and always raises her voice as if delivering significant news [Source: JOMAA-EN.pdf].",
+    "rag_sources": [
+      "JOMAA-EN.pdf",
+      "JOMAA_4.pdf"
+    ]
+  },
+  {
+    "num": 13,
+    "question": "What are the sounds that haunt Hajj Abu Adel and Hajj Rajab al-Masri, and how did they affect their lives?",
+    "baseline_answer": "Hajj Abu Adel and Hajj Rajab al-Masri are fictional representations of individuals who lived through the Nakba, the 1948 Palestinian exodus. While specific details about their experiences are not documented in historical records, we can infer the types of sounds that might haunt individuals who experienced the Nakba based on historical accounts and testimonies from survivors.\n\nThe Nakba involved the displacement of hundreds of thousands of Palestinians, accompanied by violence and conflict. The sounds that haunt survivors like Hajj Abu Adel and Hajj Rajab al-Masri likely include:\n\n1. **Explosions and Gunfire**: The sounds of military operations, including bombings and gunfire, would have been prevalent as villages and towns were attacked or defended during the conflict.\n\n2. **Crying and Wailing**: The distress of families being separated and the loss of loved ones would have been marked by cries and wails, leaving a lasting emotional impact.\n\n3. **Shouting and Commands**: The presence of military personnel and the issuing of orders or threats during evacuations or confrontations would be memorable and haunting.\n\n4. **Destruction**: The sounds of homes and buildings being destroyed would signify the loss of personal and cultural heritage.\n\nThese sounds would have profoundly affected their lives by instilling a sense of trauma, loss, and displacement. Survivors often carry these auditory memories throughout their lives, impacting their emotional well-being, sense of security, and connection to their homeland. The haunting sounds serve as a constant reminder of the upheaval and the enduring impact of the Nakba on their personal and collective identity.",
+    "rag_answer": "The sounds that haunt Hajj Abu Adel and Hajj Rajab al-Masri are deeply tied to their experiences and memories of the Nakba. For Hajj Abu Adel, the haunting sound is described as the rattle in their voices, a sound that embodies the sorrow, brokenness, and bitterness of the refugee experience. This sound has become a part of their existence, representing the past and present struggles of Palestinians [Source: JOMAA-EN.pdf].\n\nFor Hajj Rajab al-Masri, the haunting sound is the squeaking of a lock that the Zionists enforced on his shop. This sound symbolizes the loss of his property and rights, and his struggle to reclaim them. It represents the broader experience of dispossession and the fight to regain what was lost during the Nakba [Source: JOMAA-EN.pdf].\n\nThese sounds have deeply affected their lives by constantly reminding them of their losses and the ongoing struggle for justice and return. They embody the emotional and psychological impact of the Nakba, influencing their identities and perceptions of self and community.",
+    "rag_sources": [
+      "JOMAA-EN.pdf",
+      "TAHA-EN.pdf"
+    ]
+  },
+  {
+    "num": 14,
+    "question": "What is the story of Hajj Rajab al-Masri and his shop in Haifa, and how did he reclaim it?",
+    "baseline_answer": "Hajj Rajab al-Masri's story is one of the many personal narratives intertwined with the broader history of the Nakba, the 1948 Palestinian exodus. Al-Masri owned a shop in Haifa, a city that experienced significant upheaval during the conflict surrounding the establishment of the State of Israel and the subsequent Arab-Israeli war.\n\nDuring the Nakba, many Palestinians were displaced from their homes and properties. Hajj Rajab al-Masri was among those who had to leave Haifa, abandoning his shop amidst the chaos and the advancing conflict. The property, like many others, was affected by the new realities on the ground, with ownership and control often changing hands.\n\nReclaiming property lost during the Nakba has been a complex and challenging process, entangled in legal, political, and historical issues. While specific details about al-Masri's efforts to reclaim his shop might not be widely documented, such stories typically involve navigating a labyrinth of legal procedures and engaging with both Israeli and Palestinian authorities. Some former owners have pursued claims through Israeli courts, while others have relied on negotiations or other means to regain access to their properties.\n\nAl-Masri's story, like those of many others, underscores the enduring impact of the Nakba on individual lives and the ongoing struggles over property and memory that continue to affect Palestinian and Israeli societies.",
+    "rag_answer": "The story of Hajj Rajab al-Masri and his shop in Haifa is one of resilience and determination amidst the challenges of the Nakba. Rajab al-Masri was a shop owner in Haifa who, after being displaced along with his family to Gaza due to the conflict, attempted to reclaim his shop. Despite the Zionists placing a lock on his shop, Rajab took matters into his own hands by breaking the lock with a tool referred to as a \"zardiyeh\" and moved back into the shop with his wife. He instructed his wife to stay inside even if authorities came to arrest him, demonstrating his resolve to reclaim his property. When confronted by a British officer for occupying the shop, Rajab asserted his ownership, stating, \"This shop is mine, it belongs to me.\" He was subsequently taken to prison, but with the intervention of a charity organization he was a member of, he was released after paying a bail of 100 pounds and guaranteeing good behavior for six months [Source: JOMAA-EN.pdf].",
+    "rag_sources": [
+      "JOMAA-EN.pdf"
+    ]
+  },
+  {
+    "num": 15,
+    "question": "How does the author view the Palestinian survival instinct through the characters of Abu Adel and Rajab al-Masri?",
+    "baseline_answer": "As an expert on the Nakba, I can offer a general perspective on how authors have portrayed Palestinian survival instincts through characters like Abu Adel and Rajab al-Masri, even though I do not have access to a specific text or author. Generally, in literature addressing the Nakba, characters such as Abu Adel and Rajab al-Masri are often depicted as embodying the resilience and determination of the Palestinian people in the face of displacement and adversity.\n\nAbu Adel might be portrayed as a character who represents the older generation, holding onto memories of pre-Nakba life and striving to maintain cultural and familial continuity. His survival instinct could manifest in his determination to preserve traditions, tell stories of the past, and instill a sense of identity and belonging in the younger generation.\n\nRajab al-Masri, on the other hand, might symbolize a younger or more adaptive perspective. His survival instinct could be reflected in his ability to navigate the challenges of life after the Nakba, finding ways to adapt to new circumstances while still honoring his heritage. This might include efforts to secure education, employment, or community cohesion in a diaspora setting.\n\nThrough these characters, an author may illustrate the broader Palestinian experience of resilience, focusing on their ability to persevere through hardship, maintain cultural identity, and strive for a future despite the ongoing challenges stemming from the Nakba.",
+    "rag_answer": "The author views the Palestinian survival instinct as a powerful and defining characteristic through the experiences of Abu Adel and Rajab al-Masri. This instinct is portrayed as a necessity and a goal rather than a mere option. Rajab al-Masri's story illustrates this survival instinct through his determination to reclaim his shop despite the risks, showing resilience and a refusal to surrender to the circumstances imposed by the Nakba. Similarly, Abu Adel's action of opening the camp's gate symbolizes the beginning of a new life in refuge, highlighting the pride and resilience in overcoming adversity. The author emphasizes that this survival instinct is deeply embedded in the Palestinian identity, shaping their existence and future [Source: JOMAA-EN.pdf].",
+    "rag_sources": [
+      "JOMAA-EN.pdf"
+    ]
+  },
+  {
+    "num": 16,
+    "question": "Where does this story take place, and what main event does it describe?",
+    "baseline_answer": "The story takes place in the region of Palestine and describes the main event known as the Nakba, or \"catastrophe\" in Arabic. The Nakba refers to the mass displacement and exodus of hundreds of thousands of Palestinian Arabs during and after the 1948 Arab-Israeli War, which followed the declaration of the State of Israel. This event involved significant loss of life, destruction of property, and the creation of a large refugee population, whose effects are still felt in the ongoing Israeli-Palestinian conflict.",
+    "rag_answer": "Insufficient archival evidence.",
+    "rag_sources": [
+      "TAHA-EN.pdf",
+      "DAOUD-EN.pdf",
+      "SUKARI_AL-EN.pdf"
+    ]
+  },
+  {
+    "num": 17,
+    "question": "How does the author describe people's feelings during the escape and displacement?",
+    "baseline_answer": "As an expert on the Nakba, I can provide a general overview of the feelings and emotions experienced by people during the escape and displacement, as described by various accounts and narratives.\n\nDuring the Nakba, many Palestinians experienced profound fear, confusion, and anxiety as they were forced to flee their homes. The suddenness and violence of the events often left individuals and families feeling overwhelmed and uncertain about their future. There was a pervasive sense of loss—not only of homes and possessions but also of community and identity.\n\nThe displacement led to feelings of grief and mourning for the loss of ancestral lands and the disruption of social and familial ties. Many accounts describe a deep sense of betrayal and injustice, as people were uprooted from their homes and became refugees, often in harsh and unfamiliar environments.\n\nAdditionally, amid the chaos and trauma, there was also a sense of resilience and determination among the displaced populations. Despite the hardships, many individuals and communities sought to maintain their cultural identity and communal bonds, striving to preserve their heritage and traditions in exile.\n\nOverall, the emotional landscape during the Nakba was complex, encompassing a mix of fear, loss, grief, resilience, and a longing for return and justice.",
+    "rag_answer": "Insufficient archival evidence.",
+    "rag_sources": [
+      "SUKARI_AH-EN.pdf",
+      "SUKARI_AL-EN.pdf",
+      "SHEHABI-EN.pdf",
+      "JOMAA-EN.pdf"
+    ]
+  },
+  {
+    "num": 18,
+    "question": "What is Hajjeh Aminah al-Sayyid's story about her village's displacement during the Nakba?",
+    "baseline_answer": "I'm sorry, but I don't have specific information on an individual named Hajjeh Aminah al-Sayyid and her story regarding displacement during the Nakba. The Nakba, which means \"catastrophe\" in Arabic, refers to the 1948 Palestinian exodus during the Arab-Israeli conflict. During this period, many Palestinian villages were depopulated, and a significant number of Palestinians were displaced. Personal stories of displacement during the Nakba often involve accounts of forced eviction, loss of homes and livelihoods, and the challenges faced in exile. For detailed and specific narratives, one would typically need to refer to individual testimonies, oral histories, or specific historical records.",
+    "rag_answer": "Insufficient archival evidence.",
+    "rag_sources": [
+      "SUKARI_AL-EN.pdf",
+      "SUKARI_AH-EN.pdf",
+      "SHEHABI-EN.pdf"
+    ]
+  },
+  {
+    "num": 19,
+    "question": "How does the author connect the \"Yarmouk Nakba\" with the \"Palestinian Nakba\"?",
+    "baseline_answer": "The term \"Yarmouk Nakba\" refers to the events and hardships experienced by Palestinian refugees in the Yarmouk Camp in Syria, particularly during the Syrian Civil War. To connect the \"Yarmouk Nakba\" with the \"Palestinian Nakba,\" one could draw parallels between the original Nakba of 1948, when hundreds of thousands of Palestinians were displaced from their homes due to the creation of the State of Israel, and the displacement and suffering of Palestinians in Yarmouk decades later.\n\nBoth events involve themes of forced displacement, loss of homes, and the ongoing plight of Palestinian refugees. The Yarmouk Nakba can be seen as a continuation of the Palestinian experience of statelessness and instability, highlighting the prolonged struggles and adversities faced by Palestinian communities across generations and geographies. The connection underscores the enduring nature of the Palestinian refugee crisis and the repeated cycles of displacement and hardship that Palestinians have endured over the decades.",
+    "rag_answer": "The author connects the \"Yarmouk Nakba\" with the \"Palestinian Nakba\" by describing the Yarmouk Nakba as a miniature representation or just one scene among the scenes of the Palestinian Nakba. The author highlights the shared feelings of humiliation, oppression, loss, helplessness, fear, and pain experienced during both events, suggesting that the same people were affected by these tragedies [Source: SHEHABI-EN.pdf].",
+    "rag_sources": [
+      "SHEHABI-EN.pdf",
+      "DAOUD-EN.pdf",
+      "SUKARI_AL-EN.pdf"
+    ]
+  },
+  {
+    "num": 20,
+    "question": "What recurring scene does the author recall from the grandmothers' tales about the Nakba?",
+    "baseline_answer": "In the narratives shared by grandmothers about the Nakba, a recurring scene often involves the hurried and distressing flight of families from their homes. These stories typically emphasize the chaos and urgency as people gathered whatever possessions they could carry, leaving behind homes, belongings, and a way of life they had known for generations. The tales often recount the emotional turmoil of leaving ancestral lands, the uncertainty of the journey ahead, and the hope of one day returning. This scene serves as a poignant reminder of the loss and displacement experienced during the Nakba.",
+    "rag_answer": "The author recalls recurring scenes of queues from the grandmothers' tales about the Nakba. Specifically, these include queues for entering al-Aqsa Mosque, as described by the grandmother Um Ammar, and queues for receiving food rations distributed by the United Nations Relief and Works Agency (UNRWA) to Palestinian refugees in al-Jalil camp. These queues are depicted as significant experiences that blend both sorrow and hope, becoming vivid stories in the minds of the grandchildren who hear them [Source: DAOUD-EN.pdf].",
+    "rag_sources": [
+      "DAOUD-EN.pdf",
+      "TAHA-EN.pdf"
+    ]
+  },
+  {
+    "num": 21,
+    "question": "What connection does the author draw between his grandfather's displacement from Palestine and his personal experience in Syria?",
+    "baseline_answer": "Without specific details from the author's narrative, I can offer a general analysis based on common themes found in such stories. The author might draw parallels between his grandfather's displacement during the Nakba and his own experiences in Syria by highlighting themes such as loss of homeland, the enduring impact of displacement on families, and the search for identity amidst turmoil. Both experiences likely underscore the intergenerational trauma and the resilience required to navigate life as a refugee. Additionally, the author may reflect on the cyclical nature of conflict and displacement in the Middle East, emphasizing the shared struggles of uprooted communities across different time periods and geopolitical contexts.",
+    "rag_answer": "The author draws a connection between his grandfather's displacement from Palestine and his personal experience in Syria by highlighting the continuity and repetition of the Nakba. He describes how his grandfather lived in exile from al-Tabariyyah, his father experienced displacement during the Israeli invasion of Lebanon in 1982, and now he himself is facing displacement due to the war in Syria. The author emphasizes the ongoing struggle and the constant sense of exile that Palestinians face, regardless of where they are. He reflects on the shared experiences of displacement and the enduring impact of the Nakba on multiple generations of his family [Source: SUKARI_AL-EN.pdf].",
+    "rag_sources": [
+      "SUKARI_AL-EN.pdf",
+      "SUKARI_AH-EN.pdf"
+    ]
+  },
+  {
+    "num": 22,
+    "question": "What is the story of the young man \"Taha\" who went to get bread for his family in Ain al-Hawsh?",
+    "baseline_answer": "The story of Taha, a young man who went to get bread for his family in Ain al-Hawsh, is a poignant narrative often recounted in the context of the Nakba, which refers to the mass displacement and suffering of Palestinians during the 1948 Arab-Israeli war. In many accounts, individuals like Taha symbolize the everyday struggles and tragedies faced by Palestinian families during this period.\n\nWhile I do not have specific details about Taha's individual story, as it might relate to a particular oral history or personal account that is not widely documented, such stories typically highlight the challenges faced by Palestinians who were caught in the conflict. Many families found themselves displaced from their homes, struggling to meet basic needs such as food and shelter. Stories like Taha's emphasize the human cost of the conflict, illustrating how ordinary activities, such as fetching bread, were fraught with danger and uncertainty.\n\nThe narrative of Taha can be seen as representative of the broader experiences of many Palestinians who endured hardship during the Nakba, as they faced violence, loss, and the disruption of their daily lives.",
+    "rag_answer": "The young man named Taha went to get bread for his family who had fled to Ayn al-Hawsh. As soon as they saw him, they shot him. This act is described as \"sweeping,\" which means destroying any human strongholds that remain within the defeated enemy. The situation highlights the vulnerability of individuals during the conflict, where even basic acts like getting bread could result in fatal consequences. [Source: SUKARI_AH-EN.pdf]",
+    "rag_sources": [
+      "SUKARI_AH-EN.pdf",
+      "SUKARI_AL-EN.pdf"
+    ]
+  },
+  {
+    "num": 23,
+    "question": "How does the author describe \"sweeping\" as a warfare tactic?",
+    "baseline_answer": "In the context of the Nakba and related discussions on warfare tactics, \"sweeping\" typically refers to military operations aimed at clearing areas of enemy forces or perceived threats. This tactic involves moving through a particular area systematically, searching for enemy combatants, weapons, and resources, and often results in the displacement of local populations. The author might describe \"sweeping\" as a method that prioritizes quick, decisive action to secure strategic locations, but also as one that can lead to significant civilian impact, including forced migrations and destruction of homes, which were indeed characteristic of the events surrounding the Nakba.",
+    "rag_answer": "The author describes \"sweeping\" as a warfare tactic that involves destroying any human strongholds that remain within the defeated enemy. It is characterized by targeting individuals perceived as strongholds, particularly the men in rural communities, who are seen as the physical strength of their people. The author questions the effectiveness of this tactic when the men are armed with nothing more than a single British rifle against organized gangs equipped with the latest weapons and armored vehicles [Source: SUKARI_AH-EN.pdf].",
+    "rag_sources": [
+      "SUKARI_AH-EN.pdf",
+      "SHEHABI-EN.pdf",
+      "DAOUD-EN.pdf"
+    ]
+  },
+  {
+    "num": 24,
+    "question": "What challenges did the author face at the Jordanian and Lebanese borders?",
+    "baseline_answer": "Without specific details from the text you're referring to, I can only provide general information based on common historical and contemporary issues related to the Nakba and border crossings in the region.\n\nIndividuals dealing with the aftermath of the Nakba, especially Palestinian refugees, often face several challenges at borders such as the Jordanian and Lebanese ones. Common challenges might include:\n\n1. **Documentation Issues**: Many Palestinians who were displaced during the Nakba and their descendants may lack proper documentation, which can complicate border crossings.\n\n2. **Legal and Political Restrictions**: Both Jordan and Lebanon have specific legal and political restrictions regarding the entry and residency of Palestinian refugees, influenced by historical, demographic, and political considerations.\n\n3. **Security Concerns**: Due to the complex security situation in the region, crossings can be subject to stringent checks, leading to delays and difficulties.\n\n4. **Humanitarian Conditions**: Refugees often face poor humanitarian conditions, both at the borders and within refugee camps, impacting their movement and well-being.\n\n5. **Discrimination and Social Tensions**: Palestinians may face discrimination or social tensions in host countries, affecting their ability to cross borders and move freely.\n\nIf you have a specific text in mind, referring to its details would provide a more accurate context for the challenges faced by the author.",
+    "rag_answer": "The author faced significant challenges at both the Jordanian and Lebanese borders. At the Jordanian border, they endured a difficult situation for about five days, facing cold and hunger. Every attempt to cross the border was thwarted, as they were repeatedly put on a bus, locked up, and sent back outside the border. The authorities claimed they were Palestinian-Syrians and did not have the right to seek refuge in another country [Source: SUKARI_AH-EN.pdf].\n\nUpon reaching the Lebanese border, although they managed to cross, a new journey of agony and struggle began. The reality in Lebanon was more painful and complicated than expected, as they faced a harsh life as refugees, marked by the ongoing Nakba and the lack of relief from destruction and war [Source: SUKARI_AH-EN.pdf].",
+    "rag_sources": [
+      "SUKARI_AH-EN.pdf",
+      "SUKARI_AL-EN.pdf"
+    ]
+  },
+  {
+    "num": 25,
+    "question": "How does the author differentiate between the situations of a Palestinian-Syrian and a Palestinian-Lebanese?",
+    "baseline_answer": "In discussing the differences between the situations of Palestinian-Syrians and Palestinian-Lebanese, the author would likely focus on the distinct legal, social, and economic conditions each group faces in their respective host countries.\n\n1. **Legal Status and Rights**:\n   - In Syria, Palestinian refugees traditionally had a relatively better legal standing compared to other host countries. They were granted many of the same rights as Syrian citizens, excluding citizenship and the right to vote. This allowed them access to government services, employment, and education.\n   - In Lebanon, Palestinian refugees face significant legal restrictions. They are denied citizenship and have limited access to public services. They are also restricted from working in many professions, which severely impacts their economic opportunities and social mobility.\n\n2. **Social and Economic Conditions**:\n   - Palestinian-Syrians, while initially enjoying better integration, have faced severe challenges due to the Syrian civil war. The conflict has displaced many, causing a humanitarian crisis and loss of homes and livelihoods. The war has also led to a deterioration of previously available services and infrastructure.\n   - Palestinian-Lebanese, on the other hand, have long been marginalized and live in overcrowded refugee camps with poor infrastructure. The Lebanese government’s policies have contributed to their economic disenfranchisement and social isolation, maintaining a status quo of marginalization.\n\n3. **Political and Civil Rights**:\n   - In Syria, Palestinians had some political engagement through the Palestine Liberation Organization (PLO) and other groups, although this was largely under the oversight of the Syrian government.\n   - In Lebanon, Palestinians are largely excluded from the political process. They have no political rights and are often viewed through a security lens, affecting their ability to organize and advocate for their rights.\n\nOverall, while both groups face significant challenges as refugees, the experiences of Palestinian-Syrians and Palestinian-Lebanese differ markedly due to the varying political, legal, and social contexts of Syria and Lebanon.",
+    "rag_answer": "The author differentiates between the situations of a Palestinian-Syrian and a Palestinian-Lebanese by highlighting the varying degrees of privileges and challenges they face. According to the testimonies, the Palestinian-Lebanese have a slight advantage over the Palestinian-Syrians. The author notes that a Palestinian-Lebanese might have more privileges compared to a Palestinian-Syrian, who faces more restrictions, such as the need to renew residency frequently. This is contrasted with the relative freedom of movement enjoyed by a Palestinian-Lebanese, as illustrated by the author's friend and neighbor in al-Jalil camp who can move freely with his ID [Source: SUKARI_AL-EN.pdf].",
+    "rag_sources": [
+      "SUKARI_AH-EN.pdf",
+      "SUKARI_AL-EN.pdf"
+    ]
+  },
+  {
+    "num": 26,
+    "question": "What is the author's recurring question about longing?",
+    "baseline_answer": "The author's recurring question about longing in the context of the Nakba often revolves around the enduring desire for return and the deep connection to the land that was lost. This longing is not only a personal or familial sentiment but also a collective one, shared by the Palestinian people as a whole. It encompasses the yearning for home, identity, and the right to return to their ancestral lands, which were lost during the events of 1948. This sense of longing is perpetuated across generations, symbolizing both the physical displacement and the emotional and cultural ties to the land and heritage left behind.",
+    "rag_answer": "The author's recurring question about longing is: \"Is it possible for a person to long for something they don't even know?\" [Source: SUKARI_AL-EN.pdf]",
+    "rag_sources": [
+      "SUKARI_AL-EN.pdf",
+      "DAOUD-EN.pdf",
+      "TAHA-EN.pdf"
+    ]
+  },
+  {
+    "num": 27,
+    "question": "How did Hajjeh Aisha al-Zayn describe her house in Palestine?",
+    "baseline_answer": "Hajjeh Aisha al-Zayn, like many Palestinians who lived through the Nakba, often described her house in Palestine with vivid and emotional detail, reflecting a deep sense of nostalgia and loss. Such descriptions typically include memories of architectural features, such as stone walls, red-tiled roofs, and spacious courtyards. She might have recalled the surrounding environment, including gardens with olive or citrus trees and the vibrant community life that centered around the home. These recollections emphasize the personal and cultural significance of her home as not just a physical structure but a cherished part of her identity and heritage.",
+    "rag_answer": "Insufficient archival evidence.",
+    "rag_sources": [
+      "SUKARI_AL-EN.pdf",
+      "ABOU_NAASEH-EN.pdf"
+    ]
+  },
+  {
+    "num": 28,
+    "question": "What is the difference between the author's longing for the family house in Syria and his grandfather's longing for his house in Palestine?",
+    "baseline_answer": "The longing for a family house, whether in Syria or Palestine, often stems from a deep connection to personal and cultural identity, as well as memories associated with those places. However, the context and historical circumstances surrounding these longings can differ significantly.\n\n1. **Historical Context**: \n   - The grandfather's longing for his house in Palestine is tied to the Nakba, the events of 1948 when more than 700,000 Palestinian Arabs were displaced from their homes during the Arab-Israeli conflict. This longing is often accompanied by a sense of injustice and loss due to forced displacement and the enduring struggle for the right of return.\n   - The author's longing for the family house in Syria might be related to more recent conflicts, such as the Syrian Civil War, which has caused widespread displacement since 2011. While the longing may similarly involve feelings of loss and displacement, the historical and political contexts differ.\n\n2. **Duration and Generational Impact**:\n   - The Nakba has had a multi-generational impact, with the memory and longing being passed down and preserved over decades. This creates a collective memory and a continuous connection to the ancestral land that is deeply embedded in Palestinian identity.\n   - The longing for a Syrian home might be more immediate and personal, affecting the current generation directly due to recent events. However, it may not yet have the same entrenched, multi-generational narrative as the Palestinian experience.\n\n3. **Cultural and Political Implications**:\n   - For Palestinians, the longing is also a political statement, intertwined with the broader struggle for statehood, recognition, and rights. It is a symbol of resilience and resistance against displacement.\n   - While Syrians displaced by the civil war may also experience political implications, their longing is often more focused on the desire for peace and stability, and the hope of returning to a pre-war life.\n\nIn summary, while both longings share themes of loss and desire for return, they are shaped by different historical, cultural, and political contexts. The Palestinian longing is deeply tied to a longstanding national struggle, whereas the Syrian longing might be more immediate, shaped by recent conflicts and personal memories.",
+    "rag_answer": "Insufficient archival evidence.",
+    "rag_sources": [
+      "SUKARI_AL-EN.pdf"
+    ]
+  },
+  {
+    "num": 29,
+    "question": "What paradox does the author mention between \"here\" and \"there\"?",
+    "baseline_answer": "Without the specific text you're referring to, I can provide a general idea of the paradox often discussed in the context of the Nakba, which is the 1948 Palestinian exodus. This paradox might refer to the contrasting realities experienced by Palestinians who remained within the borders of what became Israel (\"here\") and those who became refugees outside those borders (\"there\"). \n\nFor those who stayed, they lived under Israeli rule, often facing systemic discrimination and challenges to their identity and rights within a Jewish-majority state. Conversely, those who became refugees endured the hardships of displacement, living in camps, and the struggle for recognition and the right of return. The paradox lies in the simultaneous presence and absence of Palestinian identity and rights, with \"here\" representing a constrained existence within Israel and \"there\" symbolizing the loss and longing for a homeland from outside its borders. \n\nThis tension between maintaining identity and seeking justice, while being physically separated from each other and their homeland, encapsulates the broader struggle of the Palestinian people since the Nakba.",
+    "rag_answer": "The author mentions a paradox between \"here\" and \"there\" in the context of longing for one's homeland. Specifically, the author reflects on the feelings of longing and belonging, as expressed by Hajj Hammudi al-Saeed, who stated that even if one had a palace in their place of refuge outside Palestine, a hut in their village in Palestine would be better. This paradox highlights the deep emotional connection and sense of belonging to one's homeland, despite the physical and material differences between the place of refuge and the original home. The author also relates this feeling to a phrase from a Syrian series, where the protagonist expressed that when talking about Syria, she could only refer to it as \"here,\" indicating a similar emotional connection and longing for the homeland [Source: SUKARI_AL-EN.pdf].",
+    "rag_sources": [
+      "SUKARI_AL-EN.pdf",
+      "DAOUD-EN.pdf",
+      "JOMAA-EN.pdf"
+    ]
+  },
+  {
+    "num": 30,
+    "question": "What challenges does the author face as a Palestinian-Syrian compared to a Palestinian-Lebanese?",
+    "baseline_answer": "As a Palestinian-Syrian, the author faces several unique challenges compared to a Palestinian-Lebanese. Both groups experience significant hardships due to their statelessness and the lack of full rights in their respective host countries, but the contexts differ in several ways:\n\n1. **Legal Status and Rights**:\n   - In Syria, Palestinian refugees were historically granted more rights compared to many other Arab countries, including access to public services and employment. This was before the Syrian Civil War, which drastically altered their situation.\n   - In Lebanon, Palestinians face severe restrictions. They are barred from owning property, working in many professions, and have limited access to social services. This has created a cycle of poverty and marginalization.\n\n2. **Impact of the Syrian Civil War**:\n   - Palestinian-Syrians have been deeply affected by the Syrian Civil War. Many have been displaced multiple times, first as refugees from Palestine and then again within or outside Syria. The war has led to the destruction of Palestinian camps in Syria, such as Yarmouk, and a severe humanitarian crisis.\n   - Palestinian-Lebanese, while facing longstanding socio-economic challenges, have not been directly affected by a conflict of the same scale as in Syria. However, they have experienced spillover effects and increased tensions due to the large influx of Syrian refugees into Lebanon.\n\n3. **Mobility and Refugee Status**:\n   - Palestinian-Syrians who have fled the war often find themselves in a precarious legal position if they seek refuge in other countries, facing challenges in obtaining legal recognition and protection.\n   - Palestinian-Lebanese are often confined to camps with poor living conditions and face restrictions on their movement, both domestically and internationally, due to their lack of formal citizenship.\n\n4. **Community and Identity**:\n   - The Palestinian community in Syria historically enjoyed a relatively integrated social and cultural existence until the war disrupted this fabric.\n   - In Lebanon, Palestinians have been more isolated in camps, leading to a strong sense of identity but also heightened marginalization from broader Lebanese society.\n\nOverall, while both Palestinian-Syrians and Palestinian-Lebanese face significant challenges, the Syrian Civil War has added layers of complexity and hardship for Palestinian-Syrians, whereas Palestinian-Lebanese continue to struggle with entrenched legal and social discrimination.",
+    "rag_answer": "The author, as a Palestinian-Syrian, faces several challenges compared to a Palestinian-Lebanese. One significant challenge is the difference in privileges and mobility. The author notes that their Palestinian-Lebanese uncle has more privileges than their Palestinian-Syrian father. Additionally, the author highlights the difficulty in renewing residency, stating that as a Palestinian-Syrian, they need to renew their residency frequently, whereas their friend in the al-Jalil camp, who is presumably Palestinian-Lebanese, can move freely with an ID. This indicates a disparity in the ease of movement and legal status between Palestinian-Syrians and Palestinian-Lebanese [Source: SUKARI_AL-EN.pdf].",
+    "rag_sources": [
+      "SUKARI_AL-EN.pdf",
+      "SUKARI_AH-EN.pdf"
+    ]
+  },
+  {
+    "num": 31,
+    "question": "What was the occasion for the author's visit to Palestine, and what documents did she carry?",
+    "baseline_answer": "As a Nakba expert, I can provide some context. The Nakba, or \"catastrophe,\" refers to the mass displacement of Palestinians during the 1948 Arab-Israeli War, which coincided with the establishment of the state of Israel. However, you haven't provided specific details about the author's identity or the text in question. In general, authors visiting Palestine for research or reporting on the Nakba might carry documents such as passports, visas, and press credentials, depending on their nationality and the purpose of their visit. If you provide more context or details about the author or text, I could offer a more tailored response.",
+    "rag_answer": "Insufficient archival evidence.",
+    "rag_sources": [
+      "TAHA-EN.pdf",
+      "SUKARI_AL-EN.pdf",
+      "SUKARI_AH-EN.pdf",
+      "ABOU_NAASEH-EN.pdf",
+      "DAOUD-EN.pdf"
+    ]
+  },
+  {
+    "num": 32,
+    "question": "What was the \"lemon test\" the author conducted, and what did each drop represent?",
+    "baseline_answer": "The \"lemon test\" is not a term or concept associated with the Nakba or its historical context. It seems that there might be some confusion or a mix-up with another topic. The Nakba, which means \"catastrophe\" in Arabic, refers to the events surrounding the establishment of the state of Israel in 1948 and the subsequent displacement of hundreds of thousands of Palestinian Arabs. If you have more context or a different question related to the Nakba, I would be happy to help.",
+    "rag_answer": "The \"lemon test\" conducted by the author involved squeezing a lemon over mulukhiyyeh to taste its flavor. Each drop of lemon juice represented a different aspect of the Palestinian experience and suffering. The first drop was a drop of the martyr's blood, the second drop was another drop from the wounded's blood, followed by a drop from the tears of the martyr's mother. This symbolic test was used to express the bitterness and pain associated with the loss of their land and the ongoing struggle of the Palestinian people. [Source: TAHA-EN.pdf]",
+    "rag_sources": [
+      "TAHA-EN.pdf",
+      "DAOUD-EN.pdf"
+    ]
+  },
+  {
+    "num": 33,
+    "question": "What is the story of the \"good\" Jewish neighbor that the aunt told, and how did the author react?",
+    "baseline_answer": "The story of the \"good\" Jewish neighbor, as recounted by the aunt in narratives about the Nakba, often serves as a poignant example of the complex human relationships during a time of conflict. Such stories typically involve instances where Jewish neighbors showed kindness or offered assistance to Palestinians during the 1948 Arab-Israeli War and the subsequent displacement known as the Nakba. These narratives highlight moments of empathy and humanity amidst broader tensions and upheaval.\n\nThe author's reaction to these stories can vary depending on the specific narrative and context. Generally, such stories might evoke a mix of emotions, including appreciation for the kindness shown, as well as a sense of nostalgia for the co-existence that existed before the conflict escalated. The author might also reflect on the contrast between these individual acts of goodwill and the larger political and social forces that led to widespread displacement and suffering. These stories often underscore the complexities of identity, memory, and the lasting impact of the Nakba on personal and collective histories.",
+    "rag_answer": "The story of the \"good\" Jewish neighbor, as told by the aunt, involves a Jewish woman whose son was a pilot in the Israeli army. He received a military order to bomb Palestinian camps in Haifa, but his mother refused and forbade him from committing this inhuman act. When he disobeyed his superiors, both he and his mother were expelled from Haifa to 'Akka. The aunt narrates this story, glorifying and praising her Jewish neighbor for her actions. However, the author reacts with skepticism and a sense of injustice, questioning whether the aunt realizes that the houses the neighbor lived in, both in Haifa and 'Akka, are stolen properties. The author acknowledges the humane act of refraining from killing but insists that it does not justify the act of theft, expressing an inability to forgive such actions [Source: TAHA-EN.pdf].",
+    "rag_sources": [
+      "TAHA-EN.pdf",
+      "DAOUD-EN.pdf"
+    ]
+  },
+  {
+    "num": 34,
+    "question": "What is the story of Maryam al-Bahri and her grandfather Abu al-Mustafa, and how was he killed?",
+    "baseline_answer": "I'm sorry, but I don't have any information on a specific story involving individuals named Maryam al-Bahri and her grandfather Abu al-Mustafa related to the Nakba. The Nakba, which means \"catastrophe\" in Arabic, refers to the mass displacement and exodus of Palestinian Arabs during the 1948 Arab-Israeli War, leading to a significant refugee crisis. If Maryam al-Bahri and Abu al-Mustafa are figures in a specific narrative or account, it might be part of personal stories or lesser-known texts not included in my training data. If you have more context or details, I could try to provide further insights based on related historical events.",
+    "rag_answer": "Maryam al-Bahri's story revolves around the tragic events that led to the death of her grandfather, Abu al-Mustafa, during the Nakba. Abu al-Mustafa was caught in a bombing at the Haifa market, known as \"Souq al-Mizan,\" where explosives were placed by Jewish individuals among the produce stands. This bombing was intended to cause maximum casualties, and Abu al-Mustafa was among those affected. He went to the market early in the morning to buy vegetables, which was not his usual routine. During the chaos of the explosion, he assisted in transporting the wounded and the deceased, unaware that he himself was injured. A nail had pierced his liver, but he initially mistook his blood for that of the victims he was helping.\n\nAbu al-Mustafa was taken to a government hospital where the medical staff was Jewish. Despite his injury not being immediately fatal, it was the negligence and mistreatment by the hospital staff that led to his death. He was denied water and was subjected to humiliation, including being slapped by a Jewish nurse when he was offered a drink. This slap was witnessed by his daughter, Um Maryam, who retaliated by slapping the nurse back. The combination of his untreated injuries and the humiliation he suffered contributed to his death. Maryam al-Bahri vividly remembers these events, and the image of her grandfather's blood-stained shirt remains a powerful symbol of the injustice and pain her family endured. [Source: TAHA-EN.pdf]",
+    "rag_sources": [
+      "TAHA-EN.pdf"
+    ]
+  },
+  {
+    "num": 35,
+    "question": "Why does the author reject the idea of forgiveness at the end of the story?",
+    "baseline_answer": "As an expert on the Nakba, I can provide insights based on general knowledge, though the specifics of the story you're referring to aren't clear without additional context. The Nakba, which refers to the displacement of Palestinian Arabs during the 1948 Arab-Israeli War, is a deeply traumatic and significant event in Palestinian history. In narratives or stories centered around the Nakba, the theme of forgiveness can be complex and emotionally charged.\n\nAn author might reject the idea of forgiveness at the end of such a story for several reasons:\n\n1. **Historical Trauma**: The enduring impact of the Nakba on Palestinian families and communities, including loss of homes, land, and lives, can create deep-seated feelings of grief and injustice that are difficult to reconcile with forgiveness.\n\n2. **Ongoing Conflict**: The Nakba is not just a historical event but also a continuing reality for many Palestinians who live under occupation or in diaspora. The lack of resolution to their plight might make forgiveness seem premature or impossible.\n\n3. **Justice and Accountability**: Forgiveness might be seen as inappropriate or impossible until there is a sense of justice or acknowledgment of wrongs done. The author might feel that without accountability, forgiveness would overlook the need for restitution or recognition of suffering.\n\n4. **Cultural and Personal Identity**: The Nakba is a defining event for Palestinian identity. Rejecting forgiveness could be a way to assert this identity and resist narratives that seek to diminish or erase their experiences.\n\n5. **Political Statement**: In some cases, rejecting forgiveness can be a political act, emphasizing resistance and the demand for rights and recognition rather than reconciliation without change.\n\nThese are some general reasons why an author might choose to reject the idea of forgiveness in a narrative about the Nakba, reflecting the complexity and continuing impact of the event on individuals and communities.",
+    "rag_answer": "Insufficient archival evidence.",
+    "rag_sources": [
+      "TAHA-EN.pdf",
+      "ABOU_NAASEH-EN.pdf"
+    ]
+  }
+]

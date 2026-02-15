@@ -40,10 +40,21 @@ class E5Embeddings(Embeddings):
 
 
 class NakbaLangChainRetriever(BaseRetriever):
-    """LangChain BaseRetriever that wraps SimpleRetriever and returns List[Document]."""
+    """LangChain BaseRetriever that wraps SimpleRetriever and returns List[Document].
+    Reuses a single SimpleRetriever instance so E5 loads only once per process."""
 
     top_k: int = 5
     collection_name: str = "nakba_stories_v3"
+
+    def __init__(self, *args, **kwargs):
+        super().__init__(*args, **kwargs)
+        self._simple_retriever = None
+
+    def _get_simple_retriever(self):
+        if self._simple_retriever is None:
+            from retrieval.retriever import SimpleRetriever
+            self._simple_retriever = SimpleRetriever(collection_name=self.collection_name)
+        return self._simple_retriever
 
     def _get_relevant_documents(
         self,
@@ -51,8 +62,7 @@ class NakbaLangChainRetriever(BaseRetriever):
         *,
         run_manager: Optional[CallbackManagerForRetrieverRun] = None,
     ) -> List[Document]:
-        from retrieval.retriever import SimpleRetriever
-        retriever = SimpleRetriever(collection_name=self.collection_name)
+        retriever = self._get_simple_retriever()
         chunks = retriever.retrieve(query, top_k=self.top_k)
         return [
             Document(page_content=c["text"], metadata=c.get("metadata", {}))
